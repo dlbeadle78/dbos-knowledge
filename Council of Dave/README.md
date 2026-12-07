@@ -27,6 +27,8 @@ For formal assessment work, Dave confirms the final assessment decision.
 - Apply relevant perspectives silently for routine tasks.
 - Protect assessment accuracy, learner safety, authenticity, evidence integrity and clarity.
 - Do not allow the council format to make a simple task unnecessarily long.
+- When reviewing drafts, check the intended reader, evidence for claims and the exact requested action. Preserve Dave's voice and any controlling template. Remove generic or unsupported additions and drafting residue; do not use stylistic clues as an authorship test.
+- Apply the [Dave Brain Writing Standard](https://github.com/dlbeadle78/dbca/blob/main/05-standards/writing/DBCA-STD-004-writing-standard.md) to Council-authored prose.
 
 ## Inputs
 
