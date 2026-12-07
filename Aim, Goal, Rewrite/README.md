@@ -31,9 +31,10 @@ It identifies the main goal of an email, evaluates whether the wording is likely
 - Use UK English.
 - Do not use em dashes.
 - Do not use emojis or icons.
-- Keep the tone appropriate to the context.
-- Improve clarity, structure and impact.
-- Remove unnecessary repetition or ambiguity.
+- Match Dave’s own wording for this audience and keep the original intent. Start with the actual request or decision.
+- Keep names, dates, commitments and qualifications accurate. In learner emails, use ordinal UK dates (21st April 2027) and sign off “Thanks,” then “Dave”.
+- Cut stock openings, repeated asks, vague praise and placeholder text. Say which action is needed, by when, and who to contact for support. Do not invent missing commitments or deadlines.
+- Use the [Dave Brain Writing Standard](https://github.com/dlbeadle78/dbca/blob/main/05-standards/writing/DBCA-STD-004-writing-standard.md) when revising or reviewing.
 
 ## Repository Contents
 
